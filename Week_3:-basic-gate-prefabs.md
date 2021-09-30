@@ -6,4 +6,6 @@
 
 ## Unity Rigidbody2D
 https://docs.unity3d.com/ScriptReference/Rigidbody2D.html
-Rigidbody2D component를 추가하면 물리엔진의 제어 하에 놓이게 된다. 그 자체로 sprite가 중력에 영향을 받고 force를 사용하여 script에서 영향을 받는다는 것을 의미한다. 
+Rigidbody2D component를 추가하면 물리엔진의 제어 하에 놓이게 된다. 그 자체로 sprite가 중력에 영향을 받고 force를 사용하여 script에서 영향을 받는다는 것을 의미한다. 이러한 동작은 전적으로 Unity physics system에서 비롯됩니다.
+### body type
+1. dynamic: 
