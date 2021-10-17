@@ -14,5 +14,9 @@ Unity에서 작성하는 스크립트는 기본적으로 Monobehaviour을 상속
 
 ```
 //Example WireBehaviourEditor.cs
+using UnityEngine;
+using UnityEditor;
 [CustomEditor(typeof(WireBehaviour))]
+[CanEditMultipleObjects]
 ```
+
