@@ -9,8 +9,7 @@ Unity에서 작성하는 스크립트는 기본적으로 Monobehaviour을 상속
 
 어떤 스크립트를 위한 커스텀 에디터를 만들고 싶다면 별도의 이름이 같지만 editor가 추가된 다른 스크립트를 작성해야 한다.
 
-`
+```
 //Example WireBehaviourEditor.cs
-
 [CustomEditor(typeof(WireBehaviour))]
-`
+```
