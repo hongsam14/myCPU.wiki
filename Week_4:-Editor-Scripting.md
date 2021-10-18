@@ -22,3 +22,13 @@ using UnityEditor;
 
  이 클래스는 Editor에서 파생되어야 한다.
 CustomEditor 속성은 이 Editor script가 어떤 컴포넌트를 위해 동작해야하는지 Unity에 알린다. CanEditMultipleObject 속성은 사용자가 이 에디터 스크립트로 여러 오브젝트를 선택하고 모두 동시에 변경할 수 있음을 Unity에 알린다.
+
+₩₩₩
+public class WireBehaviourEditor : Editor
+{
+ public override void OnInspectorGUI()
+ {
+  ~
+ }
+}
+₩₩₩
