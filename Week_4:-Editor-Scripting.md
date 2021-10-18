@@ -32,3 +32,5 @@ public class WireBehaviourEditor : Editor
  }
 }
 ```
+OnInspectorGUI는 Unity가 인스펙터에 에디터를 표시할때마다 실행이 된다. 
+
