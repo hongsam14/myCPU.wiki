@@ -8,13 +8,16 @@
 
 <--이 때, awake, start, update는 언제 호출되는가?
 runtime script일 경우:
-Awake: 1. scene이 로드될 때 스크립트가 포함된 활성 gameobject가 초기화될 때
-       2. 이전에 비활성된 gameobject가 활성으로 설정될 때
-       3. Object.Instantiate 로 생성된 gameobject가 초기화 된 후
-       응용 프로그램이 시작되기 전에 Awake 를 사용 하여 변수 또는 상태를 초기화 한다.
-Start: Update 메서드가 처음 호출되기 직전에 스크립트가 활성화되면 프레임에서 Start가 호출된다.
+* Awake:
+1. scene이 로드될 때 스크립트가 포함된 활성 gameobject가 초기화될 때
+2. 이전에 비활성된 gameobject가 활성으로 설정될 때
+3. Object.Instantiate 로 생성된 gameobject가 초기화 된 후
+응용 프로그램이 시작되기 전에 Awake 를 사용 하여 변수 또는 상태를 초기화 한다.
+* Start:
+Update 메서드가 처음 호출되기 직전에 스크립트가 활성화되면 프레임에서 Start가 호출된다.
        -> 따라서 Awake가 start 후에 호출 될 수도 있음.
-Update: MonoBehaviour가 활성화된 경우 Update가 모든 프레임에 호출된다.
+* Update:
+MonoBehaviour가 활성화된 경우 Update가 모든 프레임에 호출된다.
 
 이렇게 간단하게 editmode에서 스크립트를 실행할 수 있지만, 이 방법은 에디터 툴을 직접 만들 수 없다.
 ## 커스텀 에디터 생성
