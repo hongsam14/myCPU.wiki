@@ -6,7 +6,10 @@
 [ExecuteInEditMode]
 ```
 
+***
+
 ### [ExecuteInEditMode]에서 awake, start, update는 언제 호출되는가?
+
 runtime script일 경우:
 * Awake:
 1. scene이 로드될 때 스크립트가 포함된 활성 gameobject가 초기화될 때
@@ -19,7 +22,10 @@ Update 메서드가 처음 호출되기 직전에 스크립트가 활성화되�
 * Update:
 MonoBehaviour가 활성화된 경우 Update가 모든 프레임에 호출된다.
 
+Edit script일 경우:
+로그를 찍어보니 update밖에 안찍힘. <- 첨인 필요.
 
+***
 
 이렇게 간단하게 editmode에서 스크립트를 실행할 수 있지만, 이 방법은 에디터 툴을 직접 만들 수 없다.
 ## 커스텀 에디터 생성
