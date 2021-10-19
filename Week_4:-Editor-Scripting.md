@@ -6,7 +6,7 @@
 [ExecuteInEditMode]
 ```
 
-<--이 때, awake, start, update는 언제 호출되는가?
+### 이 때, awake, start, update는 언제 호출되는가?
 runtime script일 경우:
 * Awake:
 1. scene이 로드될 때 스크립트가 포함된 활성 gameobject가 초기화될 때
